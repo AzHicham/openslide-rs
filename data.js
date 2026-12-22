@@ -1,92 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797967627871,
+  "lastUpdate": 1797971213818,
   "repoUrl": "https://github.com/AzHicham/openslide-rs",
   "entries": {
     "openslide-rs Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "email": "29139614+renovate[bot]@users.noreply.github.com",
-            "name": "renovate[bot]",
-            "username": "renovate[bot]"
-          },
-          "committer": {
-            "email": "hicham.azimani@owkin.com",
-            "name": "Hicham Azimani",
-            "username": "AzHicham"
-          },
-          "distinct": true,
-          "id": "1a511e721d8f83659cd7068d608ea458497e26a1",
-          "message": "chore(deps): update dependency python to 3.14",
-          "timestamp": "2025-11-12T14:04:34+01:00",
-          "tree_id": "f0b53f2c9daafcd5699342972f8b22535b775222",
-          "url": "https://github.com/AzHicham/openslide-rs/commit/1a511e721d8f83659cd7068d608ea458497e26a1"
-        },
-        "date": 1762952835744,
-        "tool": "cargo",
-        "benches": [
-          {
-            "name": "deepzoom_read_image_256",
-            "value": 1160244,
-            "range": "± 17376",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_256_arc",
-            "value": 1162270,
-            "range": "± 20255",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_256_recreate_dz",
-            "value": 1163476,
-            "range": "± 14467",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512",
-            "value": 4658742,
-            "range": "± 135714",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512_arc",
-            "value": 4651946,
-            "range": "± 143970",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512_recreate_dz",
-            "value": 4673983,
-            "range": "± 151125",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_image_256",
-            "value": 1126514,
-            "range": "± 21619",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_image_512",
-            "value": 4675377,
-            "range": "± 158655",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_region_256",
-            "value": 1071295,
-            "range": "± 10829",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_region_512",
-            "value": 4495795,
-            "range": "± 223281",
-            "unit": "ns/iter"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2519,6 +2435,90 @@ window.BENCHMARK_DATA = {
             "name": "openslide_read_region_512",
             "value": 3830959,
             "range": "± 295558",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "hicham.azimani-ext@wearewaiv.com",
+            "name": "Hicham Azimani",
+            "username": "AzHicham"
+          },
+          "committer": {
+            "email": "hicham.azimani-ext@wearewaiv.com",
+            "name": "Hicham Azimani",
+            "username": "AzHicham"
+          },
+          "distinct": true,
+          "id": "af2e16a13f9374ede1309c6a06bfd7d94707c2a9",
+          "message": "ci: update the actions and semantic-release\n\n- checkout 7, cache 6, setup-python 7, codecov 7.\n- semantic-release 26 and its plugins need Node.js 26, so they run with npx:\n  cycjimmy/semantic-release-action runs on Node.js 24. Renovate tracks them.\n- The audit job uses stable Rust: the latest cargo-audit no longer builds on\n  the 1.88 of rust-toolchain.toml, so the job failed every night.\n- The archived actions-rs actions are gone.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T18:25:09Z",
+          "tree_id": "4d4eedc2af9e9a6133e5d9b6c6b7e1c7ec9a76f9",
+          "url": "https://github.com/AzHicham/openslide-rs/commit/af2e16a13f9374ede1309c6a06bfd7d94707c2a9"
+        },
+        "date": 1797971213393,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "deepzoom_read_image_256",
+            "value": 1327519,
+            "range": "± 16570",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_256_arc",
+            "value": 1328275,
+            "range": "± 17832",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_256_recreate_dz",
+            "value": 1329037,
+            "range": "± 13441",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512",
+            "value": 5252788,
+            "range": "± 147454",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512_arc",
+            "value": 5278009,
+            "range": "± 119523",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512_recreate_dz",
+            "value": 5277738,
+            "range": "± 164158",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_image_256",
+            "value": 1283753,
+            "range": "± 10611",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_image_512",
+            "value": 5317570,
+            "range": "± 160570",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_region_256",
+            "value": 1071028,
+            "range": "± 11405",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_region_512",
+            "value": 4461438,
+            "range": "± 59489",
             "unit": "ns/iter"
           }
         ]
