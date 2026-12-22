@@ -1,92 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1792403133348,
+  "lastUpdate": 1797964097409,
   "repoUrl": "https://github.com/AzHicham/openslide-rs",
   "entries": {
     "openslide-rs Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "email": "29139614+renovate[bot]@users.noreply.github.com",
-            "name": "renovate[bot]",
-            "username": "renovate[bot]"
-          },
-          "committer": {
-            "email": "hicham.azimani@owkin.com",
-            "name": "Hicham Azimani",
-            "username": "AzHicham"
-          },
-          "distinct": true,
-          "id": "11afcaafd8d4ff1dd7ccb2a9d550355817ee3ac6",
-          "message": "fix(deps): update cargo",
-          "timestamp": "2025-09-21T07:44:42+02:00",
-          "tree_id": "c37f25ffb38ec473be969c2e14cfa4754d7f6b35",
-          "url": "https://github.com/AzHicham/openslide-rs/commit/11afcaafd8d4ff1dd7ccb2a9d550355817ee3ac6"
-        },
-        "date": 1758433672199,
-        "tool": "cargo",
-        "benches": [
-          {
-            "name": "deepzoom_read_image_256",
-            "value": 1154942,
-            "range": "± 7692",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_256_arc",
-            "value": 1153917,
-            "range": "± 22737",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_256_recreate_dz",
-            "value": 1156473,
-            "range": "± 6863",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512",
-            "value": 4607138,
-            "range": "± 82247",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512_arc",
-            "value": 4619557,
-            "range": "± 138557",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512_recreate_dz",
-            "value": 4618007,
-            "range": "± 118243",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_image_256",
-            "value": 1120455,
-            "range": "± 5119",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_image_512",
-            "value": 4620377,
-            "range": "± 99918",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_region_256",
-            "value": 1068028,
-            "range": "± 7190",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_region_512",
-            "value": 4387653,
-            "range": "± 21230",
-            "unit": "ns/iter"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2519,6 +2435,90 @@ window.BENCHMARK_DATA = {
             "name": "openslide_read_region_512",
             "value": 3829188,
             "range": "± 16556",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "hicham.azimani-ext@wearewaiv.com",
+            "name": "Hicham Azimani",
+            "username": "AzHicham"
+          },
+          "committer": {
+            "email": "hicham.azimani-ext@wearewaiv.com",
+            "name": "Hicham Azimani",
+            "username": "AzHicham"
+          },
+          "distinct": true,
+          "id": "af2e16a13f9374ede1309c6a06bfd7d94707c2a9",
+          "message": "ci: update the actions and semantic-release\n\n- checkout 7, cache 6, setup-python 7, codecov 7.\n- semantic-release 26 and its plugins need Node.js 26, so they run with npx:\n  cycjimmy/semantic-release-action runs on Node.js 24. Renovate tracks them.\n- The audit job uses stable Rust: the latest cargo-audit no longer builds on\n  the 1.88 of rust-toolchain.toml, so the job failed every night.\n- The archived actions-rs actions are gone.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T18:25:09Z",
+          "tree_id": "4d4eedc2af9e9a6133e5d9b6c6b7e1c7ec9a76f9",
+          "url": "https://github.com/AzHicham/openslide-rs/commit/af2e16a13f9374ede1309c6a06bfd7d94707c2a9"
+        },
+        "date": 1797964096680,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "deepzoom_read_image_256",
+            "value": 1135029,
+            "range": "± 11297",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_256_arc",
+            "value": 1133084,
+            "range": "± 9652",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_256_recreate_dz",
+            "value": 1134390,
+            "range": "± 9144",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512",
+            "value": 4539082,
+            "range": "± 89720",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512_arc",
+            "value": 4564026,
+            "range": "± 59402",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512_recreate_dz",
+            "value": 4544443,
+            "range": "± 127457",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_image_256",
+            "value": 1094928,
+            "range": "± 8549",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_image_512",
+            "value": 4571607,
+            "range": "± 75298",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_region_256",
+            "value": 920850,
+            "range": "± 6737",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_region_512",
+            "value": 3861465,
+            "range": "± 103428",
             "unit": "ns/iter"
           }
         ]
