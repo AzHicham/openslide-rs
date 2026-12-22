@@ -13,7 +13,7 @@ jobs:
   clippy:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - name: Install dependencies
       run: make install-deps-ubuntu-openslide3
     - name: Install latest nightly
@@ -22,20 +22,11 @@ jobs:
         toolchain: ${{ env.RUST_VERSION }}
         components: clippy, rustfmt
     - name: Run cargo clippy
-      uses: actions-rs/cargo@v1
-      with:
-        command: clippy
-        args: --all --fix --all-targets --allow-dirty
+      run: cargo clippy --all --fix --all-targets --allow-dirty
     - name: Run cargo fmt
-      uses: actions-rs/cargo@v1
-      with:
-        command: fmt
-        args: --all
+      run: cargo fmt --all
     - name: Run cargo check
-      uses: actions-rs/cargo@v1
-      with:
-        command: check
-        args: --workspace --verbose
+      run: cargo check --workspace --verbose
     - name: Commit and push changes
       id: cpr
       continue-on-error: true

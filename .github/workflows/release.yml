@@ -25,24 +25,33 @@ jobs:
       id-token: write # to enable use of OIDC for npm provenance
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false # Semantic release need use SCOPED_GITHUB_TOKEN to create release
 
       - name: Install semantic-release-cargo
         uses: EricCrosson/install-github-release-binary@v2
         with:
-          targets: semantic-release-cargo/semantic-release-cargo@v2.2.30
+          targets: semantic-release-cargo/semantic-release-cargo@v2.4.84
 
+      # semantic-release 26 and its plugins need Node.js 26.13+.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          package-manager-cache: false
+
+      # npx rather than cycjimmy/semantic-release-action, which runs on Node.js 24.
       - name: Semantic Release
-        uses: cycjimmy/semantic-release-action@v6.0.0
         env:
           GITHUB_TOKEN: ${{ secrets.SCOPED_GITHUB_TOKEN }}
-        with:
-          semantic_version: 22.0.12
-          extra_plugins: |
-            @semantic-release/changelog@6.0.3
-            @semantic-release/git@10.0.1
-            @semantic-release/exec@6.0.3
-            conventional-changelog-conventionalcommits@7.0.2
-            @saithodev/semantic-release-backmerge@3.2.1
+          # None of these packages needs an install script.
+          NPM_CONFIG_IGNORE_SCRIPTS: "true"
+        run: >-
+          npx --yes
+          -p semantic-release@26.0.3
+          -p @semantic-release/changelog@8.0.0
+          -p @semantic-release/git@12.0.0
+          -p @semantic-release/exec@8.0.1
+          -p conventional-changelog-conventionalcommits@10.4.3
+          -p @saithodev/semantic-release-backmerge@4.0.1
+          semantic-release

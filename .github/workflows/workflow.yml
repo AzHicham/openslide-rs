@@ -33,14 +33,14 @@ jobs:
       INSTALL_DEPS_CMD: install-deps-${{ contains(matrix.os, 'ubuntu') && 'ubuntu' || 'macos' }}-${{ contains(matrix.feature, 'openslide4') && 'openslide4' || 'openslide3' }}
 
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - uses: dtolnay/rust-toolchain@stable
       with:
         toolchain: ${{ env.RUST_VERSION }}
         components: clippy, rustfmt
     - name: Cache sample slide
       id: cache-slide
-      uses: actions/cache@v5
+      uses: actions/cache@v6
       with:
         path: tests/assets/
         key: slides-test
@@ -60,7 +60,7 @@ jobs:
   doc-rs:
     runs-on: ubuntu-22.04
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - uses: dtolnay/rust-toolchain@stable
       with:
         toolchain: ${{ env.RUST_VERSION }}
@@ -75,13 +75,12 @@ jobs:
   pre-commit:
     runs-on: ubuntu-22.04
     steps:
-    - uses: actions/checkout@v6
-    - uses: actions-rs/toolchain@v1
+    - uses: actions/checkout@v7
+    - uses: dtolnay/rust-toolchain@stable
       with:
         toolchain: ${{ env.RUST_VERSION }}
-        override: true
         components: rustfmt, clippy
-    - uses: actions/setup-python@v6
+    - uses: actions/setup-python@v7
       with:
         python-version: '3.15'
     - name: Install pre-commit
