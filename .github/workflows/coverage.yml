@@ -15,7 +15,7 @@ jobs:
   coverage:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Install dependencies
         run: make install-deps-ubuntu-openslide4
       - uses: dtolnay/rust-toolchain@stable
@@ -23,7 +23,7 @@ jobs:
           toolchain: ${{ env.RUST_VERSION }}
       - name: Cache sample slide
         id: cache-slide
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: tests/assets/
           key: slides-test
@@ -37,7 +37,7 @@ jobs:
           cargo llvm-cov clean --workspace # remove artifacts that may affect the coverage results
           cargo llvm-cov --no-report --workspace --features deepzoom,openslide4
           cargo llvm-cov --no-run --workspace --lcov --output-path lcov.info
-      - uses: codecov/codecov-action@v5
+      - uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: lcov.info
