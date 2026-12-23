@@ -1,92 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797971443260,
+  "lastUpdate": 1798016359481,
   "repoUrl": "https://github.com/AzHicham/openslide-rs",
   "entries": {
     "openslide-rs Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "email": "29139614+renovate[bot]@users.noreply.github.com",
-            "name": "renovate[bot]",
-            "username": "renovate[bot]"
-          },
-          "committer": {
-            "email": "hicham.azimani@owkin.com",
-            "name": "Hicham Azimani",
-            "username": "AzHicham"
-          },
-          "distinct": true,
-          "id": "f5de69c0a4416f9d8da8e67f4aa251a8d29f61e1",
-          "message": "chore(deps): update pre-commit hook pre-commit/pre-commit to v4.4.0",
-          "timestamp": "2025-11-12T14:24:15+01:00",
-          "tree_id": "636eb83566b8718cdf4e9c851502f04f06971958",
-          "url": "https://github.com/AzHicham/openslide-rs/commit/f5de69c0a4416f9d8da8e67f4aa251a8d29f61e1"
-        },
-        "date": 1762953979973,
-        "tool": "cargo",
-        "benches": [
-          {
-            "name": "deepzoom_read_image_256",
-            "value": 1163191,
-            "range": "± 42213",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_256_arc",
-            "value": 1160080,
-            "range": "± 18619",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_256_recreate_dz",
-            "value": 1166991,
-            "range": "± 17258",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512",
-            "value": 4648646,
-            "range": "± 100314",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512_arc",
-            "value": 4653218,
-            "range": "± 127373",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "deepzoom_read_image_512_recreate_dz",
-            "value": 4701983,
-            "range": "± 114654",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_image_256",
-            "value": 1125916,
-            "range": "± 16166",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_image_512",
-            "value": 4653493,
-            "range": "± 96364",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_region_256",
-            "value": 1068735,
-            "range": "± 7735",
-            "unit": "ns/iter"
-          },
-          {
-            "name": "openslide_read_region_512",
-            "value": 4466038,
-            "range": "± 58314",
-            "unit": "ns/iter"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2519,6 +2435,90 @@ window.BENCHMARK_DATA = {
             "name": "openslide_read_region_512",
             "value": 2907517,
             "range": "± 162826",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "hicham.azimani-ext@wearewaiv.com",
+            "name": "Hicham Azimani",
+            "username": "AzHicham"
+          },
+          "committer": {
+            "email": "hicham.azimani-ext@wearewaiv.com",
+            "name": "Hicham Azimani",
+            "username": "AzHicham"
+          },
+          "distinct": false,
+          "id": "67fb066bf855311db92d35fdea2d0baab55d5983",
+          "message": "ci: publish to crates.io with trusted publishing\n\nThe crate only accepts trusted publishing, so the 3.1.0 job failed without a\ntoken. The workflow can also be started by hand, to publish a version whose\nrelease job failed.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T20:27:51Z",
+          "tree_id": "758417f301c37eb429e85ae1ff230441d6a19e69",
+          "url": "https://github.com/AzHicham/openslide-rs/commit/67fb066bf855311db92d35fdea2d0baab55d5983"
+        },
+        "date": 1798016358970,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "deepzoom_read_image_256",
+            "value": 1066717,
+            "range": "± 29636",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_256_arc",
+            "value": 1031869,
+            "range": "± 31411",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_256_recreate_dz",
+            "value": 1044268,
+            "range": "± 19793",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512",
+            "value": 4070246,
+            "range": "± 147647",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512_arc",
+            "value": 4036846,
+            "range": "± 120622",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "deepzoom_read_image_512_recreate_dz",
+            "value": 4112944,
+            "range": "± 119550",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_image_256",
+            "value": 1021628,
+            "range": "± 22927",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_image_512",
+            "value": 4081668,
+            "range": "± 123283",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_region_256",
+            "value": 831910,
+            "range": "± 22452",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "openslide_read_region_512",
+            "value": 3428400,
+            "range": "± 134657",
             "unit": "ns/iter"
           }
         ]
