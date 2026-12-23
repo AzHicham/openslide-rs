@@ -1,3 +1,30 @@
+## [3.1.0](https://github.com/AzHicham/openslide-rs/compare/3.0.0...3.1.0) (2026-12-23)
+
+### Features
+
+* choose how Deep Zoom levels pick their native level ([66878ad](https://github.com/AzHicham/openslide-rs/commit/66878ad7a161154582f631e0d65f87d368f2c3c4))
+* choose the filter used to resize Deep Zoom tiles ([f056a34](https://github.com/AzHicham/openslide-rs/commit/f056a34dc146078d1f3e4be6c9bfb35ee0cc8d61))
+* share one tile cache between slides ([76344da](https://github.com/AzHicham/openslide-rs/commit/76344da27c612b0209ccc3a28c405da6ccdbe640))
+
+### Bug Fixes
+
+* **deps:** update the dependencies, rstest to 0.29 ([b49c061](https://github.com/AzHicham/openslide-rs/commit/b49c0616baa6515afd4386cdac3708ed5fd59903))
+* **pre-commit:** update the renovate hook to 45.49.1 ([822b204](https://github.com/AzHicham/openslide-rs/commit/822b204c272aa89ff7500692efd87a4f2b09f397))
+
+### Documentation
+
+* build the docs.rs documentation with all features ([f8f59f5](https://github.com/AzHicham/openslide-rs/commit/f8f59f57d1ab05d6230e2397c676bcbac52d901e))
+
+### CI/CD
+
+* publish to crates.io with trusted publishing ([67fb066](https://github.com/AzHicham/openslide-rs/commit/67fb066bf855311db92d35fdea2d0baab55d5983))
+* update the actions and semantic-release ([af2e16a](https://github.com/AzHicham/openslide-rs/commit/af2e16a13f9374ede1309c6a06bfd7d94707c2a9))
+
+### Miscellaneous Chores
+
+* **deps:** update github-actions ([3d190a5](https://github.com/AzHicham/openslide-rs/commit/3d190a5b5c80063e2f126ec99da8db3a65557225))
+* **deps:** update pre-commit ([83785db](https://github.com/AzHicham/openslide-rs/commit/83785db261ea9721ced7ea84a71e4e9eba18ad47))
+
 ## [3.0.0](https://github.com/AzHicham/openslide-rs/compare/2.4.0...3.0.0) (2026-10-02)
 
 
